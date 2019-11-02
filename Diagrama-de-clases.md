@@ -1,1 +1,1 @@
-khg
+file:///C:/Users/ronny/Downloads/TECvsZOMBIES.png
