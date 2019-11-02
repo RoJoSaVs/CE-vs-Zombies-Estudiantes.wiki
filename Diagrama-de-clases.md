@@ -1,1 +1,1 @@
-file:///C:/Users/ronny/Downloads/TECvsZOMBIES.png
+![](file:///C:/Users/ronny/Downloads/TECvsZOMBIES.png)
