@@ -5,4 +5,4 @@ Se utilizo un array para modelar el tablero por el que se deben mover los enemig
 
 **Lista Enlazada:**
 ***
-Se utilizo una lista enlazada para poder guardar los enemigos que se generan en cada oleada,  haciendo que cada enemigo sea un "nodo" de la lista.
+Se utilizo una lista enlazada para poder guardar los enemigos que se generan en cada oleada,  haciendo que cada enemigo sea un "nodo" de la lista, esto con el fin de obtener un acceso mas sencillo a cada uno de los enemigos de las oleadas
