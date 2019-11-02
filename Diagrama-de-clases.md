@@ -1,1 +1,1 @@
-![](file:///C:/Users/ronny/Downloads/TECvsZOMBIES.png)
+![TECvsZOMBIES](https://user-images.githubusercontent.com/43160386/68071977-f4043d00-fd45-11e9-83a9-d91c618b2c7d.png)
