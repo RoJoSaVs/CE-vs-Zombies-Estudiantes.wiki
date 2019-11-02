@@ -1,2 +1,2 @@
 El proyecto si fue realizado casi en su totalidad, desde un punto de visto modular. La interfaz y la lógica funcionan bien por sí solas pero resultó muy complicado conectarlas. Esto debido a que la IU fue diseñada con muchos componentes estáticos y abstractos y que al intentar combinarlos con la lógica del programa resultó más difícil de lo pronosticado. Esto ocacionó que el producto final se aprecie muy incompleto.
-Se recomienda en para la próxima tomar más en cuenta las implicaciones que tiene la lógica sobre el programa con el fin de diseñar mejor los módulos.
+Se recomienda para la próxima tomar más en cuenta las implicaciones que tiene la lógica sobre el programa con el fin de diseñar mejor los módulos.
